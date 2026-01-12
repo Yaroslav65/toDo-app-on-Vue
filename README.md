@@ -1,20 +1,38 @@
-# toDo-app-on-Vue
+# 📝 Todo App (Vue 3)
 
-This template should help get you started developing with Vue 3 in Vite.
+A simple **Todo application** built with **Vue 3 and Vite**.  
+This project demonstrates a clean setup, basic task management, and deployment using GitHub Pages.
 
-## Recommended IDE Setup
+🔗 **Live Demo:**  
+https://yaroslav65.github.io/toDo-app-on-Vue/
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+---
 
-## Type Support for `.vue` Imports in TS
+## 🚀 Features
 
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
+- Add new tasks
+- Simple and minimal UI
+- Responsive layout
+- Fast build and hot reload with Vite
 
-## Customize configuration
+---
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+## 🛠️ Tech Stack
 
-## Project Setup
+| Technology       | Description               |
+| ---------------- | ------------------------- |
+| Vue 3            | Frontend framework        |
+| Vite             | Build tool and dev server |
+| JavaScript (ESM) | Application logic         |
+| Bulma            | CSS framework             |
+| Axios            | HTTP client               |
+| GitHub Pages     | Deployment                |
+
+---
+
+## 📦 Project Setup
+
+### Install dependencies:
 
 ```sh
 npm install
